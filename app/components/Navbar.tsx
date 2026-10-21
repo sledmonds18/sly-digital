@@ -51,19 +51,22 @@ export default function Navbar() {
                         Contact
                     </Link>
 
-                    <Link
+                    <a
                         href="#contact"
                         className="rounded-full bg-blue-500 px-5 py-2.5 text-sm font-medium text-white transition hover:bg-blue-600"
                     >
                         Let&apos;s Talk →
-                    </Link>
+                    </a>
                 </div>
 
                 {/* Mobile Menu Button */}
                 <button
+                    type="button"
                     onClick={() => setIsOpen(!isOpen)}
                     className="text-2xl text-white md:hidden"
-                    aria-label="Toggle menu"
+                    aria-expanded={isOpen}
+                    aria-controls="mobile-navigation"
+                    aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
                 >
                     {isOpen ? "✕" : "☰"}
                 </button>
@@ -71,7 +74,7 @@ export default function Navbar() {
 
                         {/* Mobile Navigation */}
             {isOpen && (
-            <div className="border-t border-white/10 bg-black px-6 py-6 md:hidden">
+            <div id="mobile-navigation" className="border-t border-white/10 bg-black px-6 py-6 md:hidden">
                 <div className="flex flex-col gap-5">
 
                 <Link
@@ -100,13 +103,6 @@ export default function Navbar() {
                 </Link>
 
                 <Link
-                href="#skills"
-                className="text-sm text-gray-300 transition hover:text-white"
-                >
-                Skills
-                </Link>
-
-                <Link
                     href="#about"
                     onClick={() => setIsOpen(false)}
                     className="text-gray-300 transition hover:text-white"
@@ -122,13 +118,13 @@ export default function Navbar() {
                     Contact
                 </Link>
 
-                <Link
+                <a
                     href="#contact"
                     onClick={() => setIsOpen(false)}
                     className="mt-2 rounded-full bg-blue-500 px-5 py-3 text-center font-medium text-white transition hover:bg-blue-600"
                 >
                     Let&apos;s Talk →
-                </Link>
+                </a>
 
                 </div>
             </div>

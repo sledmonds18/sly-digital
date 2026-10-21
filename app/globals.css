@@ -28,6 +28,53 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+:where(a, button, [tabindex]):focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+.ui-design-card {
+  transition: border-color 300ms ease;
+}
+
+.ui-design-preview {
+  transition: transform 500ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ui-design-card:hover {
+    border-color: rgb(6 182 212 / 0.3);
+  }
+
+  .ui-design-card:hover .ui-design-preview {
+    transform: scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .ui-design-card,
+  .ui-design-preview {
+    transition: none !important;
+  }
+
+  .ui-design-card:hover .ui-design-preview {
+    transform: none !important;
+  }
+}
 /* Sly Digital Animations */
 
 @keyframes fade-up {

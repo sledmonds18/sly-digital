@@ -86,6 +86,24 @@
                 >
                     sylvesteredmonds18@gmail.com
                 </a>
+
+                <a
+                    href="https://wa.me/233532551180"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit transition-colors duration-200 hover:text-green-400"
+                >
+                    WhatsApp
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/slyedmonds"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit transition-colors duration-200 hover:text-blue-400"
+                >
+                    LinkedIn
+                </a>
                 </div>
 
                 <a
