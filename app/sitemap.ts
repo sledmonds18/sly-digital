@@ -4,8 +4,7 @@
     export default function sitemap(): MetadataRoute.Sitemap {
     return [
         {
-        url: 'https://sly-digital.vercel.app',
-        lastModified: new Date(),
+        url: 'https://sly-digital.vercel.app/',
         changeFrequency: 'weekly',
         priority: 1,
         },
