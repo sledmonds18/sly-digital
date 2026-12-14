@@ -18,6 +18,10 @@
 
   export const metadata: Metadata = {
     metadataBase: new URL("https://sly-digital.vercel.app"),
+    
+    verification: {
+  google: "dr_9iLVuLuUREa6hVF3JxBw0h0NeBq6vmE_H7f5K72w",
+},
 
     title: {
       default: "Sly Digital | Web Development & Digital Design",
