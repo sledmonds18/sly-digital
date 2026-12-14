@@ -12,19 +12,19 @@
                         SLY<span className="text-blue-500">.</span>DIGITAL
                     </h2>
 
-                    <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
-                        Sly Digital is the creative digital brand of
-                        Sylvester Edmonds, focused on frontend development,
-                        web design, UI design and graphic design.
-                    </p>
+                <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
+                Sly Digital is the creative digital brand of
+                Sylvester Edmonds, focused on frontend development,
+                web design, UI design and graphic design.
+                </p>
 
-                    <p className="mt-4 text-sm text-gray-500">
-                        Technology meets creativity.
-                    </p>
+                <p className="mt-4 text-sm text-gray-500">
+                Technology meets creativity.
+                </p>
 
-                    <p className="mt-3 text-sm text-gray-500">
-                        Created by Sylvester Edmonds.
-                    </p>
+                <p className="mt-3 text-sm text-gray-500">
+                Created by Sylvester Edmonds.
+                </p>
                 </div>
 
 
@@ -110,13 +110,31 @@
                 >
                     LinkedIn
                 </a>
-                                <a
+                <a
                     href="https://github.com/sledmonds18"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-fit transition-colors duration-200 hover:text-blue-400"
                 >
                     GitHub
+                </a>
+
+                <a
+                    href="https://www.snapchat.com/web"
+                    target="_blank"
+                    rel="noopener noreferrer"   
+                    className="w-fit transition-colors duration-200 hover:text-blue-400"
+                >
+                    Snapchat
+                </a>
+
+                <a
+                    href="https://www.tiktok.com/foryou"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit transition-colors duration-200 hover:text-blue-400"
+                >
+                    TikTok
                 </a>
                 </div>
 

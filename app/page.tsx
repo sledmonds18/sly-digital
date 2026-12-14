@@ -16,7 +16,7 @@ export default function Home() {
             Welcome to Sly Digital
           </p>
 
-          <h1 className="max-w-4xl text-5xl font-bold leading-tight md:text-7xl animate-fade-up">
+                    <h1 className="max-w-4xl text-5xl font-bold leading-tight md:text-7xl animate-fade-up">
             Sylvester Edmonds —
             <span className="text-blue-500">
               {" "}Building Digital Experiences.
@@ -30,7 +30,6 @@ export default function Home() {
             Through Sly Digital, I create responsive websites,
             intuitive user interfaces and creative digital solutions.
           </p>
-
           <div className="mt-8 flex flex-wrap gap-4 animate-fade-up">
             <a
               href="#work"
@@ -85,27 +84,36 @@ export default function Home() {
           </div>
 
           <div>
-            <p className="text-lg leading-8 text-gray-400">
-              My name is Sylvester Edmonds, a technology enthusiast
-              with a background in Information and Communication
-              Technology. I work across IT technical support,
-              frontend development, UI design and graphic design.
-            </p>
+                <p className="text-lg leading-8 text-gray-400">
+        My name is Sylvester Edmonds, a technology enthusiast
+        with a Diploma in Information and Communication
+        Technology from the University of Professional Studies,
+        Accra (UPSA). My academic background has given me a
+        foundation in database management, information security
+        and IT systems.
+      </p>
 
-            <p className="mt-6 text-lg leading-8 text-gray-400">
-              Through Sly Digital, I bring technology and creativity
-              together to develop functional websites, design
-              intuitive interfaces and create visual content.
-              I enjoy solving problems, exploring new technologies
-              and turning ideas into meaningful digital experiences.
-            </p>
-          </div>
+      <p className="mt-6 text-lg leading-8 text-gray-400">
+        I work across IT technical support, frontend development,
+        UI design and graphic design. Through Sly Digital, I
+        bring technology and creativity together to build
+        functional websites, intuitive user interfaces and
+        engaging visual experiences.
+      </p>
+
+      <p className="mt-6 text-lg leading-8 text-gray-400">
+        I enjoy solving technical problems, exploring new
+        technologies and continuously developing my skills
+        to create meaningful digital experiences.
+      </p>
+        </div>
 
         </div>
       </section>
 
 
-        {/* Experience Section */}
+      
+      {/* Experience Section */}
   <section id="experience" className="px-6 py-24 animate-fade-up">
     <div className="mx-auto max-w-6xl">
       <div className="max-w-2xl">

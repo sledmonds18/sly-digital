@@ -16,60 +16,28 @@
     subsets: ["latin"],
   });
 
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://sly-digital.vercel.app/#website",
-        name: "Sly Digital",
-        url: "https://sly-digital.vercel.app/",
-        description:
-          "Web development, frontend development, UI design and graphic design by Sylvester Edmonds.",
-        publisher: {
-          "@id": "https://sly-digital.vercel.app/#organization",
-        },
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://sly-digital.vercel.app/#organization",
-        name: "Sly Digital",
-        url: "https://sly-digital.vercel.app/",
-        founder: {
-          "@id": "https://sly-digital.vercel.app/#person",
-        },
-      },
-      {
-        "@type": "Person",
-        "@id": "https://sly-digital.vercel.app/#person",
-        name: "Sylvester Edmonds",
-        url: "https://sly-digital.vercel.app/",
-        jobTitle:
-          "IT Technical Support Officer, Frontend Developer and UI Designer",
-        sameAs: [
-          "https://github.com/sledmonds18",
-        ],
-      },
-    ],
-  };
+  const siteUrl = "https://sly-digital.vercel.app";
 
   export const metadata: Metadata = {
-    metadataBase: new URL("https://sly-digital.vercel.app"),
-
-    verification: {
-      google: "dr_9iLVuLuUREa6hVF3JxBw0h0NeBq6vmE_H7f5K72w",
-    },
+    metadataBase: new URL(siteUrl),
 
     title: {
-      default: "Sly Digital | Web Development & Digital Design",
+      default: "Sylvester Edmonds | Sly Digital",
       template: "%s | Sly Digital",
     },
 
     description:
-      "Sly Digital is the creative digital brand of Sylvester Edmonds, focused on frontend development, web design, UI design and graphic design. Explore projects, services and digital experiences.",
+      "The portfolio of Sylvester Edmonds, an IT Technical Support Officer, Frontend Developer, UI Designer and Graphic Designer. Founder of Sly Digital, with a Diploma in Information and Communication Technology from UPSA.",
 
     applicationName: "Sly Digital",
-    authors: [{ name: "Sylvester Edmonds" }],
+
+    authors: [
+      {
+        name: "Sylvester Edmonds",
+        url: siteUrl,
+      },
+    ],
+
     creator: "Sylvester Edmonds",
     publisher: "Sly Digital",
 
@@ -87,10 +55,10 @@
     },
 
     openGraph: {
-      title: "Sly Digital | Web Development & Digital Design",
+      title: "Sylvester Edmonds | Sly Digital",
       description:
-        "Explore Sly Digital, the creative digital brand of Sylvester Edmonds, featuring web development, UI design and graphic design.",
-      url: "/",
+        "Explore the portfolio of Sylvester Edmonds, showcasing frontend development, UI design, graphic design and IT technical support.",
+      url: siteUrl,
       siteName: "Sly Digital",
       locale: "en_GH",
       type: "website",
@@ -98,9 +66,9 @@
 
     twitter: {
       card: "summary",
-      title: "Sly Digital | Web Development & Digital Design",
+      title: "Sylvester Edmonds | Sly Digital",
       description:
-        "Discover the digital projects, services and creative work of Sylvester Edmonds.",
+        "Portfolio of Sylvester Edmonds — Frontend Developer, UI Designer, Graphic Designer and IT Technical Support Officer.",
     },
 
     icons: {
@@ -108,9 +76,87 @@
     },
   };
 
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${siteUrl}/#website`,
+        name: "Sly Digital",
+        url: `${siteUrl}/`,
+        description:
+          "Sly Digital is the creative digital brand of Sylvester Edmonds, focused on frontend development, web design, UI design and graphic design.",
+        inLanguage: "en-GH",
+        publisher: {
+          "@id": `${siteUrl}/#organization`,
+        },
+        creator: {
+          "@id": `${siteUrl}/#person`,
+        },
+      },
+      {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        name: "Sly Digital",
+        url: `${siteUrl}/`,
+        description:
+          "A creative digital brand founded by Sylvester Edmonds, providing web development, UI design and graphic design services.",
+        founder: {
+          "@id": `${siteUrl}/#person`,
+        },
+      },
+      {
+        "@type": "Person",
+        "@id": `${siteUrl}/#person`,
+        name: "Sylvester Edmonds",
+        url: `${siteUrl}/`,
+        jobTitle:
+          "IT Technical Support Officer, Frontend Developer, UI Designer and Graphic Designer",
+        description:
+          "Sylvester Edmonds is an IT professional and digital creative with a Diploma in Information and Communication Technology from the University of Professional Studies, Accra. He works across IT technical support, frontend development, UI design and graphic design.",
+        alumniOf: {
+          "@type": "CollegeOrUniversity",
+          name: "University of Professional Studies, Accra",
+          alternateName: "UPSA",
+          url: "https://upsa.edu.gh/",
+        },
+        hasCredential: {
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: "Diploma",
+          name: "Diploma in Information and Communication Technology",
+          recognizedBy: {
+            "@type": "CollegeOrUniversity",
+            name: "University of Professional Studies, Accra",
+          },
+        },
+        knowsAbout: [
+          "Information and Communication Technology",
+          "IT Technical Support",
+          "Frontend Development",
+          "Web Development",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Next.js",
+          "UI Design",
+          "Graphic Design",
+          "Database Management",
+          "Information Security",
+        ],
+        sameAs: [
+          "https://github.com/sledmonds18",
+          "https://www.linkedin.com/in/slyedmonds",
+        ],
+      },
+    ],
+  };
+
   export default function RootLayout({
     children,
-  }: LayoutProps<"/">) {
+  }: Readonly<{
+    children: React.ReactNode;
+  }>) {
     return (
       <html
         lang="en"
@@ -125,7 +171,9 @@
           />
 
           <ScrollToTopOnReload />
+
           {children}
+
           <Analytics />
           <SpeedInsights />
         </body>
