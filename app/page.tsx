@@ -8,6 +8,7 @@ export default function Home() {
       <main className="min-h-screen bg-black text-white">
       <Navbar />
 
+      
       {/* Hero Section */}
       <section className="flex min-h-screen items-center px-6 pt-24 animate-fade-in">
         <div className="mx-auto w-full max-w-6xl">
@@ -16,32 +17,37 @@ export default function Home() {
           </p>
 
           <h1 className="max-w-4xl text-5xl font-bold leading-tight md:text-7xl animate-fade-up">
-            I build digital experiences that
-            look good and work well.
+            Sylvester Edmonds —
+            <span className="text-blue-500">
+              {" "}Building Digital Experiences.
+            </span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-400 animate-fade-up">
-            I&apos;m Sly, an IT Technical Support Officer, Frontend Developer,
-            UI Designer and Graphic Designer passionate about technology,
+            I&apos;m an IT Technical Support Officer, Frontend Developer
+            and Digital Designer passionate about technology,
             creativity and building useful digital experiences.
+            Through Sly Digital, I create responsive websites,
+            intuitive user interfaces and creative digital solutions.
           </p>
 
-              <div className="mt-8 flex flex-wrap gap-4 animate-fade-up">
-          <a
-            href="#work"
-            className="rounded-full bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200"
-          >
-            View My Work
-          </a>
+          <div className="mt-8 flex flex-wrap gap-4 animate-fade-up">
+            <a
+              href="#work"
+              className="rounded-full bg-white px-6 py-3 font-semibold text-black transition hover:bg-gray-200"
+            >
+              View My Work
+            </a>
 
-          <a
-            href="#contact"
-            className="rounded-full border border-gray-700 px-6 py-3 font-semibold text-white transition hover:bg-gray-900"
-          >
-            Let&apos;s Talk
-          </a>
-        </div>
-                  {/* Skills Strip */}
+            <a
+              href="#contact"
+              className="rounded-full border border-gray-700 px-6 py-3 font-semibold text-white transition hover:bg-gray-900"
+            >
+              Let&apos;s Talk
+            </a>
+          </div>
+
+          {/* Skills Strip */}
           <div className="mt-14 border-t border-white/10 pt-8">
             <p className="mb-5 text-sm uppercase tracking-[0.25em] text-gray-500">
               Skills & Technologies
@@ -62,10 +68,12 @@ export default function Home() {
         </div>
       </section>
 
+
+      
       {/* About Section */}
       <section id="about" className="px-6 py-24 animate-fade-up">
         <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2 md:items-center">
-          
+
           <div>
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-blue-500">
               About Me
@@ -78,21 +86,24 @@ export default function Home() {
 
           <div>
             <p className="text-lg leading-8 text-gray-400">
-              I&apos;m a technology enthusiast with a passion for building
-              digital experiences and solving technical problems. My interests
-              span frontend development, UI design, graphic design and IT
-              support.
+              My name is Sylvester Edmonds, a technology enthusiast
+              with a background in Information and Communication
+              Technology. I work across IT technical support,
+              frontend development, UI design and graphic design.
             </p>
 
             <p className="mt-6 text-lg leading-8 text-gray-400">
-              I enjoy turning ideas into clean, functional and visually
-              engaging digital products while continuously learning new
-              technologies and improving my skills.
+              Through Sly Digital, I bring technology and creativity
+              together to develop functional websites, design
+              intuitive interfaces and create visual content.
+              I enjoy solving problems, exploring new technologies
+              and turning ideas into meaningful digital experiences.
             </p>
           </div>
 
         </div>
       </section>
+
 
         {/* Experience Section */}
   <section id="experience" className="px-6 py-24 animate-fade-up">

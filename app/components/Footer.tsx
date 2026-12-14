@@ -6,21 +6,27 @@
             {/* Footer Top */}
             <div className="grid gap-12 md:grid-cols-3">
 
-            {/* Brand */}
-            <div>
-                <h2 className="text-2xl font-bold tracking-tight">
-                SLY<span className="text-blue-500">.</span>DIGITAL
-                </h2>
+           {/* Brand */}
+                <div>
+                    <h2 className="text-2xl font-bold tracking-tight">
+                        SLY<span className="text-blue-500">.</span>DIGITAL
+                    </h2>
 
-                <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
-                I build digital experiences that look good, work well,
-                and help businesses stand out online.
-                </p>
+                    <p className="mt-5 max-w-sm text-sm leading-7 text-gray-400">
+                        Sly Digital is the creative digital brand of
+                        Sylvester Edmonds, focused on frontend development,
+                        web design, UI design and graphic design.
+                    </p>
 
-                <p className="mt-4 text-sm text-gray-500">
-                Technology meets creativity.
-                </p>
-            </div>
+                    <p className="mt-4 text-sm text-gray-500">
+                        Technology meets creativity.
+                    </p>
+
+                    <p className="mt-3 text-sm text-gray-500">
+                        Created by Sylvester Edmonds.
+                    </p>
+                </div>
+
 
             {/* Navigation */}
             <div>
@@ -103,6 +109,14 @@
                     className="w-fit transition-colors duration-200 hover:text-blue-400"
                 >
                     LinkedIn
+                </a>
+                                <a
+                    href="https://github.com/sledmonds18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit transition-colors duration-200 hover:text-blue-400"
+                >
+                    GitHub
                 </a>
                 </div>
 
