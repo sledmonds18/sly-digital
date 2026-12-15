@@ -50,7 +50,7 @@
                 </a>
 
                 <a
-                    href="#about"
+                    href="/about"
                     className="w-fit transition-colors duration-200 hover:text-blue-500"
                 >
                     About

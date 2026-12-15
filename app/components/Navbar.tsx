@@ -42,7 +42,7 @@ export default function Navbar() {
                     </Link>
 
                     <Link
-                        href="#about"
+                        href="/about"
                         className="text-sm text-gray-300 transition hover:text-white"
                     >
                         About
@@ -107,7 +107,7 @@ export default function Navbar() {
                 </Link>
 
                 <Link
-                    href="#about"
+                    href="/about"
                     onClick={() => setIsOpen(false)}
                     className="text-gray-300 transition hover:text-white"
                 >
